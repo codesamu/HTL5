@@ -3,9 +3,6 @@ tags:
   - wirtschaft
   - moc
 ---
-
-Wirtschaft, 5. Jahrgang.
-
 ## Dateien
 
 - [[Führungsstille.pptx]] — Präsentation

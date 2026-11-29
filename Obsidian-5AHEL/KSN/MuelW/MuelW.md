@@ -5,4 +5,4 @@ tags:
 ---
 ## Dateien
 
-- [[AA02-Fronthaler.pdf]] · [[AA02-Fronthaler - CCNA - Review.docx]] — CCNA-Review
+- [[AA02-Fronthaler.pdf]] · [[AA02-Fronthaler - CCNA - Review.docx]]

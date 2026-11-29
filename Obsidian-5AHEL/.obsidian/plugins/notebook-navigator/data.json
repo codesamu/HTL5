@@ -540,6 +540,41 @@
       "folder": true,
       "tag": false,
       "property": false
+    },
+    "HWE/HWE.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "Religion/Religion.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "Wirtschaft/Wirtschaft.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "KSN/ZiegG/ZiegG.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "KSN/MuelW/MuelW.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "5AHEL.md": {
+      "folder": true,
+      "tag": true,
+      "property": false
+    },
+    "FSST/HackW/HackW.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
     }
   },
   "fileIcons": {

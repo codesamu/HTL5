@@ -2,7 +2,6 @@
 tags:
   - dic/embedded-systems
 ---
-
 ## 1. Was ist ein eingebettetes System
 
 ### 1.1 Definition und typische Merkmale

@@ -447,12 +447,12 @@
       "Equalizer"
     ],
     [
-      "30438278-1505-49c0-ac31-3fea91933325",
-      "HochPass"
-    ],
-    [
       "863ea1fd-a02d-41d5-90aa-8548fd4eec4c",
       "TiefPass"
+    ],
+    [
+      "30438278-1505-49c0-ac31-3fea91933325",
+      "HochPass"
     ],
     [
       "b966c6d7-6644-49ae-90e8-639bd7db21a8",

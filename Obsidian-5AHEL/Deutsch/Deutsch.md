@@ -3,12 +3,9 @@ tags:
   - deutsch
   - moc
 ---
-
-Deutsch, 5. Jahrgang.
-
 ## Erörterung
 
-- [[Erörterung]] — Aufbau, 3B-Schema, Schlussteil
+- [[Erörterung]]
 - [[Erörterung – Übungen]] — Übungen 6 bis 11 (S. 75–79)
 
 ## Literaturgeschichte
