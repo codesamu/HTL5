@@ -11,6 +11,7 @@ tags:
 - [[Labor]]
 - [[English]]
 - [[MTRS]]
+- [[HWE]]
 - [[KSN]]
 - [[Religion]]
 - [[Wirtschaft]]
