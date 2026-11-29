@@ -19,3 +19,8 @@ kisy/yolo/own data/**/*.[Mm][Pp]4
 # Model weights and training output
 *.pt
 runs/
+
+# Obsidian: Layout ist pro Gerät, nicht versionieren
+Obsidian-5AHEL/.obsidian/workspace.json
+Obsidian-5AHEL/.obsidian/workspace-mobile.json
+Obsidian-5AHEL/.trash/
