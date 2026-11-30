@@ -75,15 +75,15 @@
   "useDynamicIterationCount": false,
   "syncAfterMerge": false,
   "configPassphraseStore": "",
-  "encryptedPassphrase": "%$ZmApKdCryterPlLp8qV394aqkIO4neAwgfcfjqxp4JH/1XiCaru7ODRKxPxEAZ57cKsCVhf04a8yqmgejzdVdbAOBTWecwOt4bTshLIE+kGh1ZWLnUlL3uIoHoV3+5aOZIBgXRq7rO7Ym7nQsg==",
-  "encryptedIdDerivationKey": "%$ZmApKdCryterPlLp8qV394aqkIO4neAwgfcfjqxp4JG5nk8hIR2b3p5O5w+swUodr/Q7FgrgDHhbaSOWVZJnX/b4qfDz63ebFpK5VbLc1yzT6a3gKJuE18rjABJ3XzZ/KG4a7GB63bclkn240NU1ZbB3XZK11GiuFrR2Wv0P8Z7T4eiVgsHYkmXVjsThtKyGLZaOtsnVaQg7lzE3",
-  "encryptedCouchDBConnection": "%$ZmApKdCryterPlLp8qV394aqkIO4neAwgfcfjqxp4JFjWxAXZxkBAuppUIrKObCeYuTEfo3YBnbyYX8TzT4HM4MTNsO3wsbePIUE/qUudB+h1609ApB0pSk1EV/nykbDYnX6mlzcAm8X4PKBSp8sT5p+/lZjTmMB/uCZs7UlOsYgBR8RdfcsVABnNiWhoZawoz43xbFtcczZ27SXSAvQL1ulWFETJeRQnSkWzumc9Dj9GrmNF89qmrYlvOlHnNtJ66aezQCq7c76OxSnX4+BrfvhIffRq9WNQy+JfWrHJjSEtxiq7NLI1/5fLGmBbbTHAbQGEt3keM2UchHiMqpjwQAPGLpujPr89qvZrzSOYkX/V2Z/fb/4DVoE7LCvvH2KeNPHotYDg0yt6yozDBbUNoTklsfcPYL0vTGgFFfkLudNdkRGdhBhvBFZcWCgdFDZ+pnY7ZbGgNB7k4De5XrP+NBButk8W8ut82AH0M9lT9tnZA5KuOts11lFgywKRUI3ZV1wGjeBzSV1qxBK3FBtFDqaHYk0UA447nvb0dWZPTVDh1NlRADhJg==",
+  "encryptedPassphrase": "%$9xi+NnsgZns75+D7QO09UOCdokNh8yy66vrVNXzQL98PhK7x5k9IrAy9dsCpmjWO7SQ58AC0DUkTrcWjsBLdw/2BuTS/fkyFR4pk2lUX49Kc+Zox4wu8YP5FVjs7VBch+v036YXjJg7oRjS4KA==",
+  "encryptedIdDerivationKey": "%$9xi+NnsgZns75+D7QO09UOCdokNh8yy66vrVNXzQL98mBWhLfcKT02Qi3do9xzGptGuaZge05KwVp9Dp0vOvtW3lv3m1Eb37cvkIZa0GASjj0uEMVNipTiQCwQB+tOqzdkI27OjAhFrIZtEkCxAGxtg1VlpoUCRu6uNWjkGJ4TnJavBwEFlxC5hDnMnnt+8GT9XPGbuSuyIlO5PB",
+  "encryptedCouchDBConnection": "%$9xi+NnsgZns75+D7QO09UOCdokNh8yy66vrVNXzQL9+p0z5zd19UNQ5uSGOm6sUtkL78HZ+I2ZQ5kWYx/1XoVQmXhqqhe6I18KQi+fbMmXgHWZlW02IuzacHJ+5gcx2Y+foIyi+RenMLRXHYfFRH+7tHpUpKtIE4ocq43xFh/vleRb9kpu3dcaeRsvOFwTXPXwxZTjTdOR8E4iuzaXbs0wvPZJ5P2t/E3sonL+ILlnxwBmJF/2US33J1jLsqtCZxmXEReptr92D8rNAApEtMyxuPcnqZotwuQdF6+S/kHTpHj2V4p0GLKqE11Bom0MCggawBmmITC2s64u8R+AfF4B5WY3tyRA7+cdH+A8aIWTZt4IECQmVmpza9/+Swl99XZ+wT7q0bDRxcIXLhY0fHXkX4FZKtNPZ/8GRw+IISSFXWvVQn6axCtcUTmTJmaFztsQU4AKyyYjEqYGWOWU7N8lfn/Sm7BUYHcZUK/MMCl06of8vVe/4ruo/Std7+jySbfHPiuOpTBKfhLUJn7riQg4ft//F4680hLYxA3ZJZ6FcafRXf+oh1AA==",
   "permitEmptyPassphrase": false,
   "remoteConfigurations": {
     "remote-mx22dbw6-y8tv0i": {
       "id": "remote-mx22dbw6-y8tv0i",
       "name": "CouchDB obsidian.samudev.xyz",
-      "uri": "%$ZmApKdCryterPlLp8qV394aqkIO4neAwgfcfjqxp4JH4pt1PJFa+DThWKKp8pYn7NSEDxvi4GQKp296Vdy+KB/LmEmvHK0TYu9r4nwZlCyM2TQyjlvycycQ201EPLZoof6qKuxSXTRsiw2RBRscDPLlLYywx9F0wTq8ynll7QHfy6HUeX4vP04B75p+JkyZCdyEeoUW3S0bvRIcUw6w3+VvWwCU9YXgrJJpSAyN0dLdbeag5kYOQkgEF5Hz2/fUvolilpzA=",
+      "uri": "%$9xi+NnsgZns75+D7QO09UOCdokNh8yy66vrVNXzQL99rnmEMmlhybnD4zjKNMstcP0VDbRQpG/qS+JaaIW5bSCeoDwRYJCIW5AOFjkBL8ll52P+7c0W2kqRfIbfmO3b+/KIULCI8meNF5A/YkmN0EochlErJYOyvZX1Hyrz20V0EbohsAJXYnXd6D2y7z3YBpawXddLAlah6ZTy/bFdZ8G9xluXHnLBFSNGzCSEpw0kZNo/+djaJBHRdGBID6bI9HosPAPc=",
       "isEncrypted": true
     }
   },

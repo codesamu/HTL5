@@ -10,7 +10,7 @@
       "view": "Default view",
       "revertView": true,
       "openWhenEmpty": false,
-      "openOnNewTab": false,
+      "openOnNewTab": true,
       "refreshDataview": false,
       "autoCreate": false,
       "autoScroll": false,

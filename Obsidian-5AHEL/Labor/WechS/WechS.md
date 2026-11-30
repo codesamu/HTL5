@@ -6,3 +6,4 @@ tags:
 ## Themen
 
 - [[Differenzverstärker]] 
+- [[Dreieck Rechteck Generator]]
