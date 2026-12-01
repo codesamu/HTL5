@@ -84,4 +84,3 @@ $\sigma=2dag=20g$
 1. W-Rechner: $P(X\le 1460)+P(X\ge 1540)=4.55\%$
 2. ges:$\mu$
 	W-Rechner:  $\mu =0$ und $\sigma=1$ 
-	

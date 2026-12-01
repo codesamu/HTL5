@@ -2,8 +2,8 @@
   "obsidian-excalidraw-plugin",
   "obsidian-livesync",
   "homepage",
-  "notebook-navigator",
   "obsidian-latex-suite",
   "calctex",
-  "image-darkmodifier"
+  "image-darkmodifier",
+  "notebook-navigator"
 ]

@@ -1,0 +1,33 @@
+filters:
+  and:
+    - file.inFolder("MISS/Arbeitszeit")
+    - file.ext == "md"
+properties:
+  note.datum:
+    displayName: Datum
+  note.stunden:
+    displayName: Stunden
+  note.kategorie:
+    displayName: Kategorie
+  note.eingetragen:
+    displayName: Eingetragen
+views:
+  - type: table
+    name: Alle Einsätze
+    order:
+      - eingetragen
+      - datum
+      - file.name
+      - stunden
+      - kategorie
+    sort:
+      - property: datum
+        direction: DESC
+    summaries:
+      stunden: Sum
+      eingetragen: Checked
+    columnSize:
+      note.eingetragen: 27
+      note.datum: 111
+      file.name: 305
+      note.stunden: 13

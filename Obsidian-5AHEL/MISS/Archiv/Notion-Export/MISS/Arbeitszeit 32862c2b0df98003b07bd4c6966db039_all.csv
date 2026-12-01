@@ -1,0 +1,44 @@
+﻿Name,Date,Multi-select,Select,hours
+3D-model,"March 18, 2026",3D-model,Eingetragen,7
+3D-model,"March 19, 2026",3D-model,Eingetragen,3
+3D-model & fist print assembly,"March 20, 2026","3D-model, 3D-print, assembly",Eingetragen,2
+3D-model & test fit,"March 21, 2026","3D-model, 3D-print, assembly",Eingetragen,2
+Troubleshooting slicer mistakes,"March 22, 2026","3D-model, 3D-print",Eingetragen,1
+3D-model & manual supports & print assembly,"March 23, 2026","3D-model, 3D-print, assembly",Eingetragen,2
+"3D-model & Servo code & full assembly ","March 25, 2026","3D-model, 3D-print, assembly, code",Eingetragen,3
+3D-model and test prints,"March 26, 2026","3D-model, 3D-print",Eingetragen,2
+"PCB design, print, soldering","April 8, 2026","assembly, pcb",Eingetragen,6
+"Print, test & design","April 9, 2026","3D-model, 3D-print, assembly",Eingetragen,5
+"Design & 3D-model tilt mech, Servo degree code","April 22, 2026","3D-model, 3D-print, assembly, code",Eingetragen,4
+"3D-model ","April 23, 2026","3D-model, 3D-print, assembly",Eingetragen,1
+Servos & plate & pushrod,"April 29, 2026","3D-print, assembly, code",Eingetragen,4
+camera cable & PCB & 3D Assembly,"May 6, 2026","3D-model, assembly, pcb",Eingetragen,4
+display dashboard,"May 7, 2026",code,Eingetragen,3
+fix dashboard & create service,"May 10, 2026",code,Eingetragen,1
+New camera,"June 17, 2026",assembly,Eingetragen,0
+ABA Blatt,"June 29, 2026","3D-model, Write",Eingetragen,2
+3D Assembly & Dataset collection,"June 30, 2026","3D-model, Dataset, Write, assembly",Eingetragen,7
+Dokumentation,"July 1, 2026",Write,Eingetragen,4
+Camera heigt / schreiben,"July 2, 2026","3D-model, 3D-print, Write, assembly",Eingetragen,4
+Schreiben / Aba / Better Models,"July 3, 2026","3D-model, Write, pcb",Eingetragen,3
+"Print , Model & Doku","July 4, 2026","3D-model, 3D-print, Write, assembly",Eingetragen,3
+Print + assemble,"July 5, 2026","3D-print, assembly",Eingetragen,1
+citations,"August 16, 2026",Write,Eingetragen,2
+cable clips + camera cable,"August 29, 2026","3D-model, 3D-print, Write, assembly",Eingetragen,3
+blender,"September 10, 2026",3D-model,Eingetragen,5
+blender,"September 15, 2026",3D-model,Eingetragen,3
+Blender rig anfang,"September 16, 2026",3D-model,Eingetragen,2
+Texte verbessern,"September 22, 2026",Write,Eingetragen,4
+Texte verbessern + blender rig,"October 8, 2026","3D-model, Write",Eingetragen,4
+Blender physics,"October 9, 2026",3D-model,Eingetragen,1
+Blender studio setup,"October 10, 2026",3D-model,Eingetragen,1
+Blender Doku schreiben,"October 12, 2026",Write,Eingetragen,1
+LED try + Pushrod cleanup,"October 15, 2026","3D-model, Electronics",Eingetragen,2
+Ablaufdiagram + texte,"October 20, 2026","3D-model, Write",Eingetragen,1
+Esp BT server,"November 10, 2026",code,Eingetragen,1
+Esp LED API + texte,"November 14, 2026","Write, code",Eingetragen,2
+ESP32 LED + PCB design,"November 17, 2026","code, pcb",Nicht eingetragen,4
+PCB design + schreiben,"November 18, 2026","Write, pcb",Nicht eingetragen,3
+PCB print +ESP32 Case + Assembly,"November 19, 2026","3D-model, 3D-print, assembly, pcb",Nicht eingetragen,3
+schreiben,"November 24, 2026",Write,Nicht eingetragen,1
+schreiben,"November 25, 2026",Write,Nicht eingetragen,1

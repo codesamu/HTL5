@@ -575,6 +575,11 @@
       "folder": true,
       "tag": false,
       "property": false
+    },
+    "MISS/MISS.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
     }
   },
   "fileIcons": {
