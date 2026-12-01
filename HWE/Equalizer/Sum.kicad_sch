@@ -1567,28 +1567,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "8937de6a-af16-4433-9f8d-e4c5a2f53d2d")
+			(uuid "8937de6a-af16-4433-9f8d-e4c5a2f53d2e")
 		)
 		(pin "8"
-			(uuid "1587589f-3e41-4b34-907f-874f9786f6df")
+			(uuid "1587589f-3e41-4b34-907f-874f9786f6e0")
 		)
 		(pin "7"
-			(uuid "6d7d2fcb-bd73-45b9-b498-3556aaef9026")
+			(uuid "6d7d2fcb-bd73-45b9-b498-3556aaef9027")
 		)
 		(pin "6"
-			(uuid "ba814a53-adbb-47d2-9f5f-a4cd3c5f1c9f")
+			(uuid "ba814a53-adbb-47d2-9f5f-a4cd3c5f1ca0")
 		)
 		(pin "5"
-			(uuid "fa9f2443-181f-4895-8673-13a7c59bc3fd")
+			(uuid "fa9f2443-181f-4895-8673-13a7c59bc3fe")
 		)
 		(pin "1"
-			(uuid "bbfa3b8d-1487-4b61-87e4-4b532460fe6f")
+			(uuid "bbfa3b8d-1487-4b61-87e4-4b532460fe70")
 		)
 		(pin "2"
-			(uuid "055f6764-397d-449a-9f47-93982ede6b0e")
+			(uuid "055f6764-397d-449a-9f47-93982ede6b0f")
 		)
 		(pin "3"
-			(uuid "08bd8cd9-c6d7-4ec3-b185-e9b05c337a2a")
+			(uuid "08bd8cd9-c6d7-4ec3-b185-e9b05c337a2b")
 		)
 		(instances
 			(project "Equalizer"

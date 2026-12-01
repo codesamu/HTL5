@@ -1478,28 +1478,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "ba385d3d-70e2-47f0-8739-b337924622e6")
+			(uuid "ba385d3d-70e2-47f0-8739-b337924622e7")
 		)
 		(pin "6"
-			(uuid "872fc5b2-0bdc-4f5e-b2a0-6313b11c6c1e")
+			(uuid "872fc5b2-0bdc-4f5e-b2a0-6313b11c6c1f")
 		)
 		(pin "7"
-			(uuid "b3896af2-d91a-49d0-8aac-a1d30919fcca")
+			(uuid "b3896af2-d91a-49d0-8aac-a1d30919fccb")
 		)
 		(pin "4"
-			(uuid "67b75a4d-2a34-4416-b1cc-c1d16762fbb4")
+			(uuid "67b75a4d-2a34-4416-b1cc-c1d16762fbb5")
 		)
 		(pin "8"
-			(uuid "a9fedcec-f88d-4ad9-bc01-099c7b4eb8f6")
+			(uuid "a9fedcec-f88d-4ad9-bc01-099c7b4eb8f7")
 		)
 		(pin "1"
-			(uuid "f623a870-ba63-4e21-830f-e1327ed2fa60")
+			(uuid "f623a870-ba63-4e21-830f-e1327ed2fa61")
 		)
 		(pin "2"
-			(uuid "71aa9652-14e5-4879-a85e-d550e1d43d92")
+			(uuid "71aa9652-14e5-4879-a85e-d550e1d43d93")
 		)
 		(pin "3"
-			(uuid "28883267-706f-488e-992a-fd9e8ff362cb")
+			(uuid "28883267-706f-488e-992a-fd9e8ff362cc")
 		)
 		(instances
 			(project "Equalizer"
@@ -2107,28 +2107,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "ba385d3d-70e2-47f0-8739-b337924622e6")
+			(uuid "ba385d3d-70e2-47f0-8739-b337924622e8")
 		)
 		(pin "6"
-			(uuid "872fc5b2-0bdc-4f5e-b2a0-6313b11c6c1e")
+			(uuid "872fc5b2-0bdc-4f5e-b2a0-6313b11c6c20")
 		)
 		(pin "7"
-			(uuid "b3896af2-d91a-49d0-8aac-a1d30919fcca")
+			(uuid "b3896af2-d91a-49d0-8aac-a1d30919fccc")
 		)
 		(pin "4"
-			(uuid "67b75a4d-2a34-4416-b1cc-c1d16762fbb4")
+			(uuid "67b75a4d-2a34-4416-b1cc-c1d16762fbb6")
 		)
 		(pin "8"
-			(uuid "a9fedcec-f88d-4ad9-bc01-099c7b4eb8f6")
+			(uuid "a9fedcec-f88d-4ad9-bc01-099c7b4eb8f8")
 		)
 		(pin "1"
-			(uuid "f623a870-ba63-4e21-830f-e1327ed2fa60")
+			(uuid "f623a870-ba63-4e21-830f-e1327ed2fa62")
 		)
 		(pin "2"
-			(uuid "71aa9652-14e5-4879-a85e-d550e1d43d92")
+			(uuid "71aa9652-14e5-4879-a85e-d550e1d43d94")
 		)
 		(pin "3"
-			(uuid "28883267-706f-488e-992a-fd9e8ff362cb")
+			(uuid "28883267-706f-488e-992a-fd9e8ff362cd")
 		)
 		(instances
 			(project "Equalizer"
@@ -2444,7 +2444,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "226R"
+		(property "Value" "172R"
 			(at 72.39 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)

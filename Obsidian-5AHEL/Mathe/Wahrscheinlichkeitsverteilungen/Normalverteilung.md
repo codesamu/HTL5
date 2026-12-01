@@ -59,3 +59,29 @@ $\mu = 35\,\text{cm}$, $\sigma = 2\,\text{cm}$
 
    90 % aller Holzscheitel aus dem Bereich $[31,71; 38,29]$
 4. $P(34\le X\le 36) = 0,4$
+
+---
+9.71
+
+$\mu = 68g$
+ges: $\sigma$
+
+1.Möglichkeit:
+	NLöse(Normal(68,x,63)=0.1)
+	$\sigma = 3.9$
+2.Möglichkeit:
+	W-Rechner mit $\mu =0$ und $\sigma=1$
+	$Z_0$ in Ursprüngliche Formel einsetzen:
+	$$
+			\sigma = \frac{x_0-\mu}{z_0}
+	$$
+
+---
+9.73
+$\mu=1.5kg=1500g$
+$\sigma=2dag=20g$
+
+1. W-Rechner: $P(X\le 1460)+P(X\ge 1540)=4.55\%$
+2. ges:$\mu$
+	W-Rechner:  $\mu =0$ und $\sigma=1$ 
+	
