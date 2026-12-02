@@ -108,10 +108,10 @@
   "useFloatingToolbars": true,
   "toolbarVisibility": {
     "navigation": {
-      "toggleDualPane": true,
+      "toggleDualPane": false,
       "expandCollapse": true,
       "calendar": true,
-      "hiddenItems": true,
+      "hiddenItems": false,
       "rootReorder": true,
       "newFolder": true
     },
@@ -577,6 +577,11 @@
       "property": false
     },
     "MISS/MISS.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
+    },
+    "MTRS/1. Test/1. Test.md": {
       "folder": true,
       "tag": false,
       "property": false

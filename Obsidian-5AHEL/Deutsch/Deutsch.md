@@ -16,3 +16,7 @@ tags:
 
 - [[Zusammenfassung – Arbeitsauftrag 18.11]] — Zusammenfassen, Konjunktiv I, Textsorten
 - [[Zusammenfassung – Wenn Mensch und Technik verschmelzen]] — Beispieltext zum Thema Cyborgs
+
+## Leserbrief
+
+- [[Leserbrief - Buchaufgaben]] – Buchaufgaben S.88 - S.95
