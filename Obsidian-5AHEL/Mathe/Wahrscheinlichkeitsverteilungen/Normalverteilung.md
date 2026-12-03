@@ -80,7 +80,25 @@ ges: $\sigma$
 9.73
 $\mu=1.5kg=1500g$
 $\sigma=2dag=20g$
-
 1. W-Rechner: $P(X\le 1460)+P(X\ge 1540)=4.55\%$
 2. ges:$\mu$
 	W-Rechner:  $\mu =0$ und $\sigma=1$ 
+$$
+Z=\frac{x-\mu}{\sigma}=-2.33
+$$
+$$
+Z_{0}=\frac{x_{0}-\mu}{\sigma} \\-2.33=\frac{1470-\mu}{20} \\ \mu = 1516.6g
+$$
+3. $\mu = 1500g$
+	ges. $\sigma$
+	$\sigma$ NLöse(Normal(1500,x,1470)=0.01) = 12.9g
+
+---
+9.76
+1. P($X\le 1$)=8.08%
+2. ges: $\mu \space \& \space \sigma$
+	Gleichungssystem:
+	Normal(x,y,1.02)=0.04
+	Normal(x,y,1.1)=0.95
+	$\mu = 1.061kg$
+	$\sigma = 0.0236kg$
