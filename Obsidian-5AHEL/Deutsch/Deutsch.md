@@ -20,3 +20,4 @@ tags:
 ## Leserbrief
 
 - [[Leserbrief - Buchaufgaben]] – Buchaufgaben S.88 - S.95
+- [[Übungstext 1 – Leserbrief]] – Leserbrief zu Ingrid Brodnig, „Keine Macht den negativen Schlagzeilen"

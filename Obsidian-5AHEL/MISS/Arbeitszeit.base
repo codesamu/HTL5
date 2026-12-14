@@ -2,6 +2,8 @@ filters:
   and:
     - file.inFolder("MISS/Arbeitszeit")
     - file.ext == "md"
+summaries:
+  Unique: values.unique().length
 properties:
   note.datum:
     displayName: Datum
@@ -29,5 +31,5 @@ views:
     columnSize:
       note.eingetragen: 27
       note.datum: 111
-      file.name: 305
+      file.name: 294
       note.stunden: 13

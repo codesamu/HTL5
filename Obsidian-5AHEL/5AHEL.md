@@ -13,6 +13,7 @@ tags:
 - [[MTRS]]
 - [[HWE]]
 - [[KSN]]
+- [[KISY]]
 - [[Religion]]
 - [[Wirtschaft]]
 ---

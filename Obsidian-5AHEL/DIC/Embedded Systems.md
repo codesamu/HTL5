@@ -135,3 +135,10 @@ Für ES sind insbesondere folgende EU-Regelwerke relevant:
   - Die RED-Security-Anforderungen werden mit 11. Dezember 2027 aufgehoben → CRA.
 
 Mit einem ESP lässt sich einfach ein Projekt mit Bluetooth oder WLAN im Unterricht realisieren. Wird jedoch daraus ein kommerzielles Produkt, so sind die **REGULATORISCHEN VORGABEN ZWINGEND** einzuhalten.
+
+---
+gefehlt
+
+---
+
+

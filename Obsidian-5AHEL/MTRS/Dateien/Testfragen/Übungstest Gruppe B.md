@@ -74,12 +74,12 @@ Bei der Herstellung einer PN-Photodiode diffundieren Defektelektronen in den (1)
 **a) 4-Bit-ADW nach sukzessiver Approximation (6 P)**
 Eingangsbereich 0 … 16 V, am Eingang liegt $U_{\text{analog}} = 11{,}2$ V. Trage für jeden Schritt die Vergleichsspannung, das Vergleichsergebnis (< oder >) und das gesetzte Bit in die Tabelle ein und gib das digitale Ergebnis sowie den zugehörigen Bereich an.
 
-| Schritt | Vergleichsspannung $U_{\text{ref}}$ | Ergebnis (< oder >) | Bit |
-|---|---|---|---|
-| 1 |  |  | Bit 3 = |
-| 2 |  |  | Bit 2 = |
-| 3 |  |  | Bit 1 = |
-| 4 |  |  | Bit 0 = |
+| Schritt | Vergleichsspannung $U_{\text{ref}}$ | Ergebnis (< oder >) | Bit     |
+| ------- | ----------------------------------- | ------------------- | ------- |
+| 1       |                                     |                     | Bit 3 = |
+| 2       |                                     |                     | Bit 2 = |
+| 3       |                                     |                     | Bit 1 = |
+| 4       |                                     |                     | Bit 0 = |
 
 Digitales Ergebnis: __________ entspricht dem Bereich: __________
 
